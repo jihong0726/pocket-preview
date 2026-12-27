@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex,nofollow,noarchive,nosnippet" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' blob:; img-src data:; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'"
+    />
+    <meta name="theme-color" content="#faf7ee" />
+    <link rel="icon" href="data:," />
+    <title>手机预览</title>
+    <style>
+      #welcome {
+        padding: 22dvh 1.5rem 0;
+        text-align: center;
+        color: #1b594c;
+        font:
+          600 1.15rem/1.6 -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+      }
+      #welcome small {
+        display: block;
+        color: #6a665c;
+        font-size: 0.92rem;
+        font-weight: 400;
+        margin: 10px auto;
+        max-width: 24rem;
+      }
+      #welcome button {
+        font: inherit;
+        font-size: 1rem;
+        border: none;
+        border-radius: 14px;
+        background: #1b594c;
+        color: white;
+        min-height: 48px;
+        padding: 0 23px;
+        margin-top: 18px;
+      }
+      #welcome i {
+        display: block;
+        font:
+          500 2.4rem Georgia,
+          serif;
+        color: #b43f26;
+        margin-bottom: 18px;
+      }
+    </style>
+    <script defer src="./launch.js"></script>
+  </head>
+  <body style="margin: 0; background: #faf7ee">
+    <div id="root">
+      <section id="welcome" aria-live="polite">
+        <i aria-hidden="true">✳</i><span id="status">正在打开预览…</span><small id="hint"></small
+        ><button id="again" hidden>重试</button><noscript>请用 Safari 打开链接，并启用 JavaScript。</noscript>
+      </section>
+    </div>
+  </body>
+</html>
